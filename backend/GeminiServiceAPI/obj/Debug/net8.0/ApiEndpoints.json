@@ -1,0 +1,28 @@
+[
+  {
+    "ContainingType": "GeminiServiceAPI.Controllers.GeminiController",
+    "Method": "GetAnswer",
+    "RelativePath": "api",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "questionParams",
+        "Type": "GeminiServiceAPI.Models.QuestionParams",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "GeminiServiceAPI.Models.GeminiResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  }
+]
