@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("GeminiServiceAPI")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1a97a2811e750d8b11208f0bab0af6274782b371")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+bb60bbdc4f520e1d92f9ba922b287f50ac4f46e0")]
 [assembly: System.Reflection.AssemblyProductAttribute("GeminiServiceAPI")]
 [assembly: System.Reflection.AssemblyTitleAttribute("GeminiServiceAPI")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

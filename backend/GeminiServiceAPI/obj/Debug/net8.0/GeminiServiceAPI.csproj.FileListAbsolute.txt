@@ -34,3 +34,5 @@ D:\Projects\JavaScript\VSCode\gemini-clone\backend\GeminiServiceAPI\obj\Debug\ne
 D:\Projects\JavaScript\VSCode\gemini-clone\backend\GeminiServiceAPI\obj\Debug\net8.0\GeminiServiceAPI.pdb
 D:\Projects\JavaScript\VSCode\gemini-clone\backend\GeminiServiceAPI\obj\Debug\net8.0\GeminiServiceAPI.genruntimeconfig.cache
 D:\Projects\JavaScript\VSCode\gemini-clone\backend\GeminiServiceAPI\obj\Debug\net8.0\ref\GeminiServiceAPI.dll
+D:\Projects\JavaScript\VSCode\gemini-clone\backend\GeminiServiceAPI\bin\Debug\net8.0\DotNetEnv.dll
+D:\Projects\JavaScript\VSCode\gemini-clone\backend\GeminiServiceAPI\bin\Debug\net8.0\Sprache.dll

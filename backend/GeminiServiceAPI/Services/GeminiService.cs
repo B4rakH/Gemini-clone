@@ -14,7 +14,7 @@ namespace GeminiServiceAPI.Services
             GeminiResponse response = new GeminiResponse()
             {
                 question = question,
-                answer = $"API called succesfully! The question: ${question}"
+                answer = $"API called succesfully! The question: {question}"
             };
 
             return response;

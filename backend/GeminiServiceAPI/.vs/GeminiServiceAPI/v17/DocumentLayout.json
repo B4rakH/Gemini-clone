@@ -3,20 +3,20 @@
   "WorkspaceRootPath": "D:\\Projects\\JavaScript\\VSCode\\gemini-clone\\backend\\GeminiServiceAPI\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{BD1E63E2-1507-4127-A408-D322987C790E}|GeminiServiceAPI.csproj|d:\\projects\\javascript\\vscode\\gemini-clone\\backend\\geminiserviceapi\\.env||{8B382828-6202-11D1-8870-0000F87579D2}",
-      "RelativeMoniker": "D:0:0:{BD1E63E2-1507-4127-A408-D322987C790E}|GeminiServiceAPI.csproj|solutionrelative:.env||{8B382828-6202-11D1-8870-0000F87579D2}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{BD1E63E2-1507-4127-A408-D322987C790E}|GeminiServiceAPI.csproj|d:\\projects\\javascript\\vscode\\gemini-clone\\backend\\geminiserviceapi\\services\\geminiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{BD1E63E2-1507-4127-A408-D322987C790E}|GeminiServiceAPI.csproj|solutionrelative:services\\geminiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD1E63E2-1507-4127-A408-D322987C790E}|GeminiServiceAPI.csproj|d:\\projects\\javascript\\vscode\\gemini-clone\\backend\\geminiserviceapi\\controllers\\geminicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD1E63E2-1507-4127-A408-D322987C790E}|GeminiServiceAPI.csproj|solutionrelative:controllers\\geminicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{BD1E63E2-1507-4127-A408-D322987C790E}|GeminiServiceAPI.csproj|d:\\projects\\javascript\\vscode\\gemini-clone\\backend\\geminiserviceapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{BD1E63E2-1507-4127-A408-D322987C790E}|GeminiServiceAPI.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{BD1E63E2-1507-4127-A408-D322987C790E}|GeminiServiceAPI.csproj|d:\\projects\\javascript\\vscode\\gemini-clone\\backend\\geminiserviceapi\\controllers\\geminicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BD1E63E2-1507-4127-A408-D322987C790E}|GeminiServiceAPI.csproj|solutionrelative:controllers\\geminicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{BD1E63E2-1507-4127-A408-D322987C790E}|GeminiServiceAPI.csproj|d:\\projects\\javascript\\vscode\\gemini-clone\\backend\\geminiserviceapi\\.env||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{BD1E63E2-1507-4127-A408-D322987C790E}|GeminiServiceAPI.csproj|solutionrelative:.env||{8B382828-6202-11D1-8870-0000F87579D2}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{BD1E63E2-1507-4127-A408-D322987C790E}|GeminiServiceAPI.csproj|d:\\projects\\javascript\\vscode\\gemini-clone\\backend\\geminiserviceapi\\models\\geminiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -34,7 +34,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Bookmark",
@@ -46,7 +46,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 3,
               "Title": ".env",
               "DocumentMoniker": "D:\\Projects\\JavaScript\\VSCode\\gemini-clone\\backend\\GeminiServiceAPI\\.env",
               "RelativeDocumentMoniker": ".env",
@@ -59,13 +59,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "GeminiService.cs",
               "DocumentMoniker": "D:\\Projects\\JavaScript\\VSCode\\gemini-clone\\backend\\GeminiServiceAPI\\Services\\GeminiService.cs",
               "RelativeDocumentMoniker": "Services\\GeminiService.cs",
               "ToolTip": "D:\\Projects\\JavaScript\\VSCode\\gemini-clone\\backend\\GeminiServiceAPI\\Services\\GeminiService.cs",
               "RelativeToolTip": "Services\\GeminiService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABNAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAcAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-08T18:30:47.083Z",
               "EditorCaption": ""
@@ -85,7 +85,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 1,
               "Title": "GeminiController.cs",
               "DocumentMoniker": "D:\\Projects\\JavaScript\\VSCode\\gemini-clone\\backend\\GeminiServiceAPI\\Controllers\\GeminiController.cs",
               "RelativeDocumentMoniker": "Controllers\\GeminiController.cs",
@@ -106,8 +106,7 @@
               "RelativeToolTip": "Models\\GeminiResponse.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-06T20:34:46.791Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-06T20:34:46.791Z"
             },
             {
               "$type": "Document",
@@ -119,8 +118,7 @@
               "RelativeToolTip": "Services\\IGeminiService.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA6AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-06T20:05:07.755Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-06T20:05:07.755Z"
             }
           ]
         }
