@@ -4,6 +4,6 @@ namespace GeminiServiceAPI.Services
 {
     public interface IGeminiService
     {
-        GeminiResponse GetGeminiResponse(string question);
+        Task<GeminiResponse> GetGeminiResponse(string question);
     }
 }

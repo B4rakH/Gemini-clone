@@ -8,8 +8,10 @@ namespace GeminiServiceAPI.Services
         {
         }
 
-        public GeminiResponse GetGeminiResponse(string prompt)
+        public async Task<GeminiResponse> GetGeminiResponse(string prompt)
         {
+            await Task.Delay(3000);
+
             // FOR TEST:
             GeminiResponse response = new GeminiResponse()
             {

@@ -4,35 +4,57 @@ import axios from "axios";
 export const AppContext = createContext();
 
 export const AppContextProvider = (props) => {
+  const API_URL = "https://localhost:8080/"; // API URL'inizi güncelleyin
   const inputRef = useRef(null);
   const [isLoading, setIsLoading] = useState(false);
   const [showResult, setShowResult] = useState(false);
   const [prevPrompts, setPrevPrompts] = useState([]);
-  const API_URL = "https://localhost:8080/"; // Update with your actual API URL
-  const [response, setResponse] = useState();
-  //#endregion
+  const [chat, setChat] = useState([]);
+  const [response, setResponse] = useState("");
+  const [prompt, setPrompt] = useState("");
 
-  const onSent = async (e, prompt) => {
-    await postPrompt(e, prompt);
+  const delayParam = (index, nextWord) => {
+    setTimeout(() => {
+      setResponse((prev) => prev + nextWord);
+    }, 75 * index);
   };
 
-  const postPrompt = async (e, prompt) => {
+  const onSent = async (e, userPrompt) => {
     e.preventDefault();
+    if (!userPrompt) return;
 
     setIsLoading(true);
+    setPrompt(userPrompt);
+    // setResponse("");
 
+    const rawResponse = await postPrompt(e, userPrompt);
+
+    if (rawResponse) {
+      const words = rawResponse.split(" ");
+      for (let i = 0; i < words.length; i++) {
+        delayParam(i, `${words[i]} `);
+      }
+
+      const formattedResponse = rawResponse
+        .replace(/\*\*(.*?)\*\*/g, "<b>$1</b>")
+        .replace(/\*/g, "<br/>");
+
+      setChat({ prompt: userPrompt, response: formattedResponse });
+    }
+    setIsLoading(false);
+  };
+
+  const postPrompt = async (e, userPrompt) => {
     try {
-      const response = await axios.post(API_URL + "api", {
-        prompt: prompt,
+      const apiResponse = await axios.post(API_URL + "api", {
+        prompt: userPrompt,
       });
-      const data = response.data;
-      setResponse(data.response);
-      console.log("Response from API:", data);
+      const data = apiResponse.data;
+      return data.response;
     } catch (error) {
       console.error("Error fetching data:", error);
-      setResponse("There was an error. Please try again.");
+      return "Error from post prompt";
     } finally {
-      setIsLoading(false);
       setShowResult(true);
     }
   };
@@ -41,11 +63,10 @@ export const AppContextProvider = (props) => {
     inputRef,
     isLoading,
     showResult,
-    setShowResult,
-    prevPrompts,
-    setPrevPrompts,
     onSent,
-    response,
+    chat,
+    response, // API'den gelen ham yanıt
+    prompt, // Ekrana yazdırılan metin
   };
 
   return (

@@ -84,7 +84,7 @@
 }
 
 .result {
-    padding: 0px 5px;
+    padding: 0px 5%;
     max-height: 70vh;
     overflow-y: scroll;
 }
@@ -125,4 +125,11 @@
     background: linear-gradient(to right, #9ed7ff, #ffffff, #9ed7ff);
     background-size: 800px 50px;
     height: 20px;
+    animation: loader 3s infinite linear;
+}
+
+@keyframes loader{
+    0% { background-position: -800px 0; }
+
+    100% { background-position: 800px 0; }
 }

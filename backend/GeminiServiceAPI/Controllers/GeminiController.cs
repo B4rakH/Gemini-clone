@@ -15,9 +15,9 @@ namespace GeminiServiceAPI.Controllers
         }
 
         [HttpPost]
-        public ActionResult<GeminiResponse> GetAnswer([FromBody] PromptParams promptParams) 
+        public async Task<ActionResult<GeminiResponse>> GetAnswer([FromBody] PromptParams promptParams)
         {
-            GeminiResponse response = _geminiService.GetGeminiResponse(promptParams.prompt);
+            GeminiResponse response = await _geminiService.GetGeminiResponse(promptParams.prompt);
 
             return Ok(response);
         }

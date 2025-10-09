@@ -4,8 +4,15 @@ import { assets } from "../../assets/assets";
 import { AppContext } from "../../context/Context";
 
 const Main = () => {
-  const { onSent, inputRef, showResult, setShowResult, isLoading, response } =
-    useContext(AppContext);
+  const {
+    inputRef,
+    isLoading,
+    showResult,
+    onSent,
+    chat,
+    response, // API'den gelen ham yanıt
+    prompt, // Ekrana yazdırılan metin
+  } = useContext(AppContext);
 
   return (
     <div className="main">
@@ -14,15 +21,23 @@ const Main = () => {
         <img src={assets.user_icon} alt="" />
       </div>
       <div className="main-container">
-        {showResult ? (
+        {isLoading || showResult ? (
           <div className="result">
             <div className="result-title">
               <img src={assets.user_icon} alt="" />
-              <p>{inputRef.current.value}</p>
+              <p>{prompt}</p>
             </div>
             <div className="result-data">
               <img src={assets.gemini_icon} alt="" />
-              <p>{response}</p>
+              {isLoading ? (
+                <div className="loader">
+                  <hr />
+                  <hr />
+                  <hr />
+                </div>
+              ) : (
+                <p dangerouslySetInnerHTML={{ __html: chat.response }}></p>
+              )}
             </div>
           </div>
         ) : (
