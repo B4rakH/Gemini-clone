@@ -8,13 +8,12 @@ namespace GeminiServiceAPI.Services
         {
         }
 
-        public GeminiResponse GetGeminiResponse(string question)
+        public GeminiResponse GetGeminiResponse(string prompt)
         {
             // FOR TEST:
             GeminiResponse response = new GeminiResponse()
             {
-                question = question,
-                answer = $"API called succesfully! The question: {question}"
+                response = $"API called succesfully! The question: {prompt}"
             };
 
             return response;

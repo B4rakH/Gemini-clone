@@ -1,42 +1,11 @@
-import { useState, useRef } from "react";
+import { useState, useRef, useContext } from "react";
 import "./Main.css";
 import { assets } from "../../assets/assets";
-import axios from "axios";
+import { AppContext } from "../../context/Context";
 
 const Main = () => {
-  //#region States
-  const inputRef = useRef(null);
-  const [isLoading, setIsLoading] = useState(false);
-  const [showResult, setShowResult] = useState(false);
-  const API_URL = "https://localhost:8080/"; // Update with your actual API URL
-  const question = useRef(null);
-  const answer = useRef(null);
-  //#endregion
-
-  //#region Functions
-  const postQuestion = async (e) => {
-    e.preventDefault();
-
-    setIsLoading(true);
-
-    question.current = inputRef.current.value.trim();
-
-    try {
-      const response = await axios.post(API_URL + "api", {
-        question: question.current,
-      });
-      const data = response.data;
-      console.log(JSON.stringify(data));
-      answer.current = data.answer;
-    } catch (error) {
-      console.error("Error fetching data:", error);
-      answer.current = error.response.data;
-    } finally {
-      setIsLoading(false);
-      setShowResult(true);
-    }
-  };
-  //#endregion
+  const { onSent, inputRef, showResult, setShowResult, isLoading, response } =
+    useContext(AppContext);
 
   return (
     <div className="main">
@@ -49,11 +18,11 @@ const Main = () => {
           <div className="result">
             <div className="result-title">
               <img src={assets.user_icon} alt="" />
-              <p>{question.current}</p>
+              <p>{inputRef.current.value}</p>
             </div>
             <div className="result-data">
               <img src={assets.gemini_icon} alt="" />
-              <p>{answer.current}</p>
+              <p>{response}</p>
             </div>
           </div>
         ) : (
@@ -69,7 +38,7 @@ const Main = () => {
                 <input
                   onKeyDown={(e) => {
                     if (e.key === "Enter") {
-                      postQuestion(e);
+                      onSent(e, inputRef.current.value);
                     }
                   }}
                   ref={inputRef}
@@ -79,7 +48,11 @@ const Main = () => {
                 <div>
                   <img src={assets.gallery_icon} alt="" />
                   <img src={assets.mic_icon} alt="" />
-                  <img onClick={postQuestion} src={assets.send_icon} alt="" />
+                  <img
+                    onClick={(e) => onSent(e, inputRef.current.value)}
+                    src={assets.send_icon}
+                    alt=""
+                  />
                 </div>
               </div>
               <p className="bottom-info">

@@ -14,17 +14,17 @@
           "content": {
             "application/json": {
               "schema": {
-                "$ref": "#/components/schemas/QuestionParams"
+                "$ref": "#/components/schemas/PromptParams"
               }
             },
             "text/json": {
               "schema": {
-                "$ref": "#/components/schemas/QuestionParams"
+                "$ref": "#/components/schemas/PromptParams"
               }
             },
             "application/*+json": {
               "schema": {
-                "$ref": "#/components/schemas/QuestionParams"
+                "$ref": "#/components/schemas/PromptParams"
               }
             }
           }
@@ -59,21 +59,17 @@
       "GeminiResponse": {
         "type": "object",
         "properties": {
-          "question": {
-            "type": "string",
-            "nullable": true
-          },
-          "answer": {
+          "response": {
             "type": "string",
             "nullable": true
           }
         },
         "additionalProperties": false
       },
-      "QuestionParams": {
+      "PromptParams": {
         "type": "object",
         "properties": {
-          "question": {
+          "prompt": {
             "type": "string",
             "nullable": true
           }

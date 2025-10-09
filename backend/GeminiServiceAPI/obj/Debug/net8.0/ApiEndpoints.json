@@ -8,8 +8,8 @@
     "Order": 0,
     "Parameters": [
       {
-        "Name": "questionParams",
-        "Type": "GeminiServiceAPI.Models.QuestionParams",
+        "Name": "promptParams",
+        "Type": "GeminiServiceAPI.Models.PromptParams",
         "IsRequired": true
       }
     ],

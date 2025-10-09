@@ -1,7 +1,6 @@
 ﻿using GeminiServiceAPI.Models;
 using GeminiServiceAPI.Services;
 using Microsoft.AspNetCore.Mvc;
-using System.Threading.Tasks;
 
 namespace GeminiServiceAPI.Controllers
 {
@@ -16,9 +15,9 @@ namespace GeminiServiceAPI.Controllers
         }
 
         [HttpPost]
-        public ActionResult<GeminiResponse> GetAnswer([FromBody] QuestionParams questionParams) 
+        public ActionResult<GeminiResponse> GetAnswer([FromBody] PromptParams promptParams) 
         {
-            GeminiResponse response = _geminiService.GetGeminiResponse(questionParams.question);
+            GeminiResponse response = _geminiService.GetGeminiResponse(promptParams.prompt);
 
             return Ok(response);
         }
