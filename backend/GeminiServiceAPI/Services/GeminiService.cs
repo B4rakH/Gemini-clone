@@ -1,24 +1,19 @@
 ﻿using GeminiServiceAPI.Models;
+using Google.GenAI;
 
 namespace GeminiServiceAPI.Services
 {
-    public class GeminiService : IGeminiService
+    public class GeminiService(Client client) : IGeminiService
     {
-        public GeminiService() 
-        {
-        }
-
         public async Task<GeminiResponse> GetGeminiResponse(string prompt)
         {
-            await Task.Delay(3000);
+            var response = await client.Models.GenerateContentAsync(
+              model: "gemini-2.5-flash", contents: prompt
+            );
 
-            // FOR TEST:
-            GeminiResponse response = new GeminiResponse()
-            {
-                response = $"API called succesfully! The question: {prompt}"
+            return new GeminiResponse{
+                Response = response.Candidates[0].Content.Parts[0].Text ?? "No response received"
             };
-
-            return response;
         }
     }
 }

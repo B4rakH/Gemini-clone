@@ -1,5 +1,7 @@
-
 using GeminiServiceAPI.Services;
+using GeminiServiceAPI.Middleware;
+using Google.GenAI;
+using DotNetEnv;
 
 namespace GeminiServiceAPI
 {
@@ -7,9 +9,11 @@ namespace GeminiServiceAPI
     {
         public static void Main(string[] args)
         {
+            Env.Load();
             var builder = WebApplication.CreateBuilder(args);
 
             // Add services to the container.
+            builder.Services.AddSingleton(sp => new Client()); // For using GeminiService
             builder.Services.AddScoped<IGeminiService, GeminiService>();
 
             builder.Services.AddControllers();
@@ -29,6 +33,9 @@ namespace GeminiServiceAPI
             });
 
             var app = builder.Build();
+
+            // Use exception handler middleware
+            app.UseMiddleware<ExceptionHandlerMiddleware>();
 
             // Configure the HTTP request pipeline.
             if (app.Environment.IsDevelopment())

@@ -1,3 +1,337 @@
-backend/**/.env
+# ==========================
+# Backend (.NET/C#) Ignores
+# ==========================
 
+# Build results
+backend/**/bin/
+backend/**/obj/
+backend/**/out/
+
+# Visual Studio cache/options
+backend/**/.vs/
+backend/**/.vscode/
+!backend/**/.vscode/extensions.json
+backend/**/*.suo
+backend/**/*.user
+backend/**/*.userosscache
+backend/**/*.sln.docstates
+
+# User-specific files
+backend/**/*.rsuser
+backend/**/*.userprefs
+
+# Mono auto generated files
+backend/**/mono_crash.*
+
+# Build Results
+backend/**/[Dd]ebug/
+backend/**/[Dd]ebugPublic/
+backend/**/[Rr]elease/
+backend/**/[Rr]eleases/
+backend/**/x64/
+backend/**/x86/
+backend/**/[Ww][Ii][Nn]32/
+backend/**/[Aa][Rr][Mm]/
+backend/**/[Aa][Rr][Mm]64/
+backend/**/bld/
+backend/**/[Bb]in/
+backend/**/[Oo]bj/
+backend/**/[Ll]og/
+backend/**/[Ll]ogs/
+
+# Visual Studio profiler
+backend/**/*.psess
+backend/**/*.vsp
+backend/**/*.vspx
+backend/**/*.sap
+
+# Visual Studio Trace Files
+backend/**/*.e2e
+
+# TFS 2012 Local Workspace
+backend/**/$tf/
+
+# ReSharper
+backend/**/_ReSharper*/
+backend/**/*.[Rr]e[Ss]harper
+backend/**/*.DotSettings.user
+
+# JustCode
+backend/**/.JustCode
+
+# TeamCity
+backend/**/_TeamCity*
+
+# DotCover
+backend/**/*.dotCover
+
+# AxoCover
+backend/**/.axoCover/*
+backend/**/coverage*.json
+backend/**/coverage*.xml
+backend/**/coverage*.info
+
+# Visual Studio code coverage results
+backend/**/*.coverage
+backend/**/*.coveragexml
+
+# NCrunch
+backend/**/_NCrunch_*
+backend/**/*.*crunch*.local.xml
+backend/**/nCrunchTemp_*
+
+# MightyMoose
+backend/**/*.mm.*
+backend/**/AutoTest.Net/
+
+# Web workbench (sass)
+backend/**/.sass-cache/
+
+# Installshield output folder
+backend/**/[Ee]xpress/
+
+# DocProject
+backend/**/DocProject/buildhelp/
+backend/**/DocProject/Help/*.HxT
+backend/**/DocProject/Help/*.HxC
+backend/**/DocProject/Help/*.hhc
+backend/**/DocProject/Help/*.hhk
+backend/**/DocProject/Help/*.hhp
+backend/**/DocProject/Help/Html2
+backend/**/DocProject/Help/html
+
+# Publish Web Output
+backend/**/*.Publish.xml
+backend/**/*.pubxml
+backend/**/*.publishproj
+
+# Microsoft Azure Web App publish settings
+backend/**/PublishScripts/
+
+# NuGet Packages
+backend/**/*.nupkg
+backend/**/*.snupkg
+backend/**/packages/
+backend/**/project.lock.json
+backend/**/project.fragment.lock.json
+backend/**/artifacts/
+
+# NuGet Symbol Packages
+backend/**/*.snupkg
+
+# Microsoft Azure Build Output
+backend/**/csx/
+backend/**/*.build.csdef
+
+# Microsoft Azure Emulator
+backend/**/ecf/
+backend/**/rcf/
+
+# Windows Store app package directories and files
+backend/**/AppPackages/
+backend/**/BundleArtifacts/
+backend/**/Package.StoreAssociation.xml
+backend/**/_pkginfo.txt
+backend/**/*.appx
+backend/**/*.appxbundle
+backend/**/*.appxupload
+
+# Visual Studio cache files
+backend/**/*.VC.db
+backend/**/*.VC.VC.opendb
+
+# Visual Studio profiler
+backend/**/*.psess
+backend/**/*.vsp
+backend/**/*.vspx
+backend/**/*.sap
+
+# Cake
+backend/**/tools/**
+backend/**/.dotnet-tools.json
+
+# Environment variables
+backend/**/.env
+backend/**/.env.local
+backend/**/.env.*.local
+
+# Rider
+backend/**/.idea/
+backend/**/*.sln.iml
+
+# ==========================
+# Frontend (Node/React/Vite) Ignores
+# ==========================
+
+# Dependencies
+frontend/**/node_modules/
+frontend/**/jspm_packages/
+
+# Build outputs
+frontend/**/dist/
+frontend/**/dist-ssr/
+frontend/**/build/
+frontend/**/.next/
+frontend/**/out/
+
+# Logs
+frontend/**/logs/
+frontend/**/*.log
+frontend/**/npm-debug.log*
+frontend/**/yarn-debug.log*
+frontend/**/yarn-error.log*
+frontend/**/pnpm-debug.log*
+frontend/**/lerna-debug.log*
+
+# Environment variables
 frontend/**/.env
+frontend/**/.env.local
+frontend/**/.env.*.local
+frontend/**/.env.development.local
+frontend/**/.env.test.local
+frontend/**/.env.production.local
+
+# Editor directories and files
+frontend/**/.vscode/*
+!frontend/**/.vscode/extensions.json
+frontend/**/.idea
+frontend/**/*.suo
+frontend/**/*.ntvs*
+frontend/**/*.njsproj
+frontend/**/*.sln
+frontend/**/*.sw?
+frontend/**/.DS_Store
+
+# Testing
+frontend/**/coverage/
+frontend/**/.nyc_output/
+
+# Parcel cache
+frontend/**/.cache/
+frontend/**/.parcel-cache/
+
+# Next.js
+frontend/**/.next/
+frontend/**/out/
+
+# Gatsby
+frontend/**/.cache/
+frontend/**/public
+
+# Vite
+frontend/**/vite.config.js.timestamp-*
+frontend/**/vite.config.ts.timestamp-*
+
+# TypeScript
+frontend/**/*.tsbuildinfo
+
+# Optional npm cache directory
+frontend/**/.npm
+
+# Optional eslint cache
+frontend/**/.eslintcache
+
+# Optional stylelint cache
+frontend/**/.stylelintcache
+
+# Microbundle cache
+frontend/**/.rpt2_cache/
+frontend/**/.rts2_cache_cjs/
+frontend/**/.rts2_cache_es/
+frontend/**/.rts2_cache_umd/
+
+# Optional REPL history
+frontend/**/.node_repl_history
+
+# Yarn
+frontend/**/.yarn/cache
+frontend/**/.yarn/unplugged
+frontend/**/.yarn/build-state.yml
+frontend/**/.yarn/install-state.gz
+frontend/**/.pnp.*
+
+# Temporary files
+frontend/**/*.local
+frontend/**/*.tmp
+frontend/**/*.temp
+
+# ==========================
+# OS Specific
+# ==========================
+
+# Windows
+[Tt]humbs.db
+[Tt]humbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+
+# ==========================
+# IDE and Editor
+# ==========================
+
+# VSCode
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+!.vscode/*.code-snippets
+*.code-workspace
+
+# JetBrains
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# Visual Studio
+.vs/
+
+# Sublime Text
+*.sublime-workspace
+*.sublime-project
+
+# Vim
+[._]*.s[a-v][a-z]
+[._]*.sw[a-p]
+[._]s[a-rt-v][a-z]
+[._]ss[a-gi-z]
+[._]sw[a-p]
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+
+# ==========================
+# Other
+# ==========================
+
+# Backup files
+*.bak
+*.backup
+*.old
+
+# Lock files (optional - uncomment if needed)
+# frontend/**/package-lock.json
+# frontend/**/yarn.lock
+# frontend/**/pnpm-lock.yaml

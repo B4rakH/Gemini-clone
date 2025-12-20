@@ -4,20 +4,14 @@ import { assets } from "../../assets/assets";
 import { AppContext } from "../../context/Context";
 
 const Main = () => {
-  const {
-    inputRef,
-    isLoading,
-    showResult,
-    onSent,
-    chat,
-    response, // API'den gelen ham yanıt
-    prompt, // Ekrana yazdırılan metin
-  } = useContext(AppContext);
+  const { inputRef, isLoading, showResult, onSent, chat, response, prompt } =
+    useContext(AppContext);
 
   return (
     <div className="main">
       <div className="nav">
         <p>Gemini</p>
+        {/** TODO: Update user icon png*/}
         <img src={assets.user_icon} alt="" />
       </div>
       <div className="main-container">
@@ -36,47 +30,45 @@ const Main = () => {
                   <hr />
                 </div>
               ) : (
-                <p dangerouslySetInnerHTML={{ __html: chat.response }}></p>
+                <p dangerouslySetInnerHTML={{ __html: response }}></p>
               )}
             </div>
           </div>
         ) : (
-          <>
-            <div className="greet">
-              <p>
-                <span>Hello, Dev.</span>
-              </p>
-              <p>How can I help you today?</p>
-            </div>
-            <div className="main-bottom">
-              <div className="search-box">
-                <input
-                  onKeyDown={(e) => {
-                    if (e.key === "Enter") {
-                      onSent(e, inputRef.current.value);
-                    }
-                  }}
-                  ref={inputRef}
-                  type="text"
-                  placeholder="Enter a prompt here"
-                />
-                <div>
-                  <img src={assets.gallery_icon} alt="" />
-                  <img src={assets.mic_icon} alt="" />
-                  <img
-                    onClick={(e) => onSent(e, inputRef.current.value)}
-                    src={assets.send_icon}
-                    alt=""
-                  />
-                </div>
-              </div>
-              <p className="bottom-info">
-                Gemini may display inaccurate or offensive info, so double-check
-                it responses.
-              </p>
-            </div>
-          </>
+          <div className="greet">
+            <p>
+              <span>Hello, Dev.</span>
+            </p>
+            <p>How can I help you today?</p>
+          </div>
         )}
+        <div className="main-bottom">
+          <div className="search-box">
+            <input
+              onKeyDown={(e) => {
+                if (e.key === "Enter") {
+                  onSent(e, inputRef.current.value);
+                }
+              }}
+              ref={inputRef}
+              type="text"
+              placeholder="Enter a prompt here"
+            />
+            <div>
+              <img src={assets.gallery_icon} alt="" />
+              <img src={assets.mic_icon} alt="" />
+              <img
+                onClick={(e) => onSent(e, inputRef.current.value)}
+                src={assets.send_icon}
+                alt=""
+              />
+            </div>
+          </div>
+          <p className="bottom-info">
+            Gemini may display inaccurate or offensive info, so double-check it
+            responses.
+          </p>
+        </div>
       </div>
     </div>
   );

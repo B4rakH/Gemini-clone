@@ -6,18 +6,17 @@ namespace GeminiServiceAPI.Controllers
 {
     [ApiController]
     [Route("api")]
-    public class GeminiController : ControllerBase
+    public class GeminiController(IGeminiService geminiService) : ControllerBase
     {
-        private readonly IGeminiService _geminiService;
-        public GeminiController(IGeminiService geminiService) 
-        {
-        _geminiService = geminiService;
-        }
-
         [HttpPost]
-        public async Task<ActionResult<GeminiResponse>> GetAnswer([FromBody] PromptParams promptParams)
+        public async Task<IActionResult> GetAnswer([FromBody] PromptParams promptParams)
         {
-            GeminiResponse response = await _geminiService.GetGeminiResponse(promptParams.prompt);
+            var prompt = promptParams.Prompt;
+
+            if (prompt == string.Empty)
+                return BadRequest("Prompt cannot be empty.");
+
+            var response = await geminiService.GetGeminiResponse(prompt);
 
             return Ok(response);
         }

@@ -1,7 +1,7 @@
 ﻿namespace GeminiServiceAPI.Models
 {
-    public class GeminiResponse
+    public record GeminiResponse
     {
-        public string? response { get; set; }
+        public required string Response { get; set; }
     }
 }

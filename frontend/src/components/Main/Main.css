@@ -74,6 +74,7 @@
 .search-box img {
     width: 30px;
     margin: 10px;
+    cursor: pointer;
 }
 
 .bottom-info {
@@ -132,4 +133,20 @@
     0% { background-position: -800px 0; }
 
     100% { background-position: 800px 0; }
+}
+
+@media (max-width:600px){
+    .main-bottom input{
+        flex: none;
+        width: 150px;
+    }
+    .main-bottom img{
+        width: 20px;
+    }
+    .search-box{
+        padding: 5px 10px;
+    }
+    .search-box div{
+        gap: 5px;
+    }
 }
